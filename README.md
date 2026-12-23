@@ -1,22 +1,20 @@
-# Hi, I'm HelicasE 👋
+# Hi, I'm HelicasE
 
-Computer Science student at Shanghai University, focused on **verifiable AI agents, evidence-aware RAG, and reliable AI backend systems**.
+CS undergrad at Shanghai University, building **verifiable AI tooling, local-first products, and inference systems**.
 
-I like building the layer between an LLM demo and a system people can actually inspect: bounded execution graphs, permission-aware retrieval, structured fallbacks, traces, replay, and evaluation gates.
+## Projects
 
-## Featured work
+- **[AI PR Review](https://github.com/HelicasECoode42/ai-pr-review)** — Local-first AI PR review CLI & GitHub Actions workflow with mechanical witness verification, hotspot slicing, doc-drift detection, and strict token budgets.
+- **[PressRoom](https://github.com/HelicasECoode42/PressRoom)** — Browser-based Chinese book & doujin interior typesetting workbench powered by Typst WASM (3mm bleed, zines, colophon, GB/T 15834 checks). · [Live demo](https://helicasecoode42.github.io/PressRoom/)
+- **[EchoForge](https://github.com/HelicasECoode42/EchoForge)** — Agent reliability harness with bounded execution graphs, evidence-aware RAG, trace/replay, and offline evaluation gates.
 
-- **[EchoForge](https://github.com/HelicasECoode42/EchoForge)** — an Agent reliability harness with bounded execution graphs, evidence-aware RAG, trace/replay, and offline evaluation gates.
-- **[AI PR Review](https://github.com/HelicasECoode42/ai-pr-review)** — evidence-first code review across GitHub Actions, Web, and VS Code, backed by a shared review engine.
+## Interests
 
+`AI Agents` · `AI Infra` · `LLM Evaluation` · `Python` · `TypeScript` · `FastAPI` · `Developer Tools`
 
-## Engineering interests
+## Reach out
 
-`AI Agents` · `RAG` · `LLM Evaluation` · `FastAPI` · `Python` · `Java / Redis` · `Developer Tools`
+I'm open to **AI Agent / AI Infra / AI backend internship opportunities** and happy to chat about developer tools or open-source work.
 
-## Links
-
-- Blog: [helicase.xin](https://helicase.xin)
 - Email: [3518702778@qq.com](mailto:3518702778@qq.com)
-
-> Currently seeking AI Agent application / AI backend internship opportunities.
+- Blog: [helicase.xin](https://helicase.xin)
