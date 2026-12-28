@@ -9,10 +9,6 @@ CS undergrad at Shanghai University, building **verifiable AI tooling, local-fir
 - **[PressRoom](https://github.com/HelicasECoode42/PressRoom)** — Browser-based Chinese book & doujin interior typesetting workbench powered by Typst WASM (3mm bleed, zines, colophon, GB/T 15834 checks). · [Live demo](https://helicasecoode42.github.io/PressRoom/)
 - **[EchoForge](https://github.com/HelicasECoode42/EchoForge)** — Agent reliability harness with bounded execution graphs, evidence-aware RAG, trace/replay, and offline evaluation gates.
 
-## Open Source
-
-- **[wenet-e2e/wenet#2873](https://github.com/wenet-e2e/wenet/pull/2873)** *(merged)* — Restore ModelScope downloads and validate model archives before caching in CLI.
-- **[sgl-project/sglang-omni#5654](https://github.com/sgl-project/sglang-omni/pull/5654)** *(open)* — Reject audio inputs with non-finite samples before inference.
 
 ## Interests
 
